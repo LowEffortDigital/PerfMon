@@ -14,7 +14,7 @@ PerfMon v2.5.0 delivers a ~4.7 MB native binary footprint across macOS and iOS, 
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 55)
+## What's New in v2.5 (`v2.5.0`, Build 56)
 
 - **Unified Native Architecture**: Shared native core (Mach/BSD/POSIX C FFI & IOKit) targeting both **macOS 14+** and **iOS / iPadOS 16+** from a single high-performance codebase.
 - **Ultra-Lightweight Footprint**: Native release binary (~5 MB) with sub-millisecond hardware sampling, minimal RSS footprint, and near-zero idle CPU overhead.
