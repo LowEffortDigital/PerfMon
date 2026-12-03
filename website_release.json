@@ -2,6 +2,7 @@
   "app": "perfmon",
   "name": "PerfMon",
   "version": "v2.5.0",
+  "build": 57,
   "tagline": "Native Task Manager, Sub-Millisecond Mach Telemetry & Desktop HUD Suite",
   "short_description": "An ultra-lightweight (~4.7 MB) native macOS & iOS system monitor with sub-millisecond Mach/Darwin hardware telemetry, custom tabbed Main/Header/Footer widget studio, telemetry card styles, magnetic 16pt desktop HUD grid snapping, Dock-free accessory mode, per-process/socket network speeds, USB/Thunderbolt bus diagnostics, and Low Effort Suite cross-app theme sync.",
   "spotlight_description": "PerfMon v2.5.0 delivers a unified native architecture across macOS and iOS with a ~4.7 MB binary footprint, sub-millisecond Mach/BSD hardware polling, negligible background CPU/RAM overhead, a full custom widget studio (tabbed Main/Header/Footer designer, toggleable chrome with full-card bleed, 8 telemetry chart styles, custom Solid/Gradient/Wallpaper surfaces, 30-step undo & Copy Widget), magnetic 16pt desktop grid snapping, Dock-free background mode, and Low Effort Suite theme sync.",
